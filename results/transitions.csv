@@ -1,0 +1,10 @@
+seed,codebert,cfvul_correct,cfvul_tied,cfvul_reversed
+13,correct,94,1,41
+13,tied,127,1,73
+13,reversed,113,0,114
+21,correct,96,1,64
+21,tied,100,2,91
+21,reversed,99,1,110
+42,correct,75,0,56
+42,tied,108,4,88
+42,reversed,110,0,123

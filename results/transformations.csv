@@ -1,0 +1,5 @@
+model,comparison,pairs,original_pct,comments_pct,generated_pct,declarations_pct,hyphens_pct
+CodeBERT,before_vs_padded,133,12.41,2.26,13.91,4.51,14.66
+CodeBERT,padded_vs_fixed,133,12.41,82.71,51.13,70.68,27.82
+CFVul,before_vs_padded,133,49.62,25.56,52.63,21.80,30.08
+CFVul,padded_vs_fixed,133,49.62,80.45,42.11,79.70,71.43

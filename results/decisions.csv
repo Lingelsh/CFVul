@@ -1,0 +1,4 @@
+seed,same_correct,same_tied,same_reversed,different_correct,different_tied,different_reversed,window_correct,window_tied,window_reversed,cfvul_correct,cfvul_tied,cfvul_reversed
+13,132,201,225,4,0,2,211,16,337,334,2,228
+21,155,193,201,6,0,9,199,21,344,295,4,265
+42,129,200,228,2,0,5,208,15,341,293,4,267
